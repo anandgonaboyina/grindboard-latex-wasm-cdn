@@ -1,0 +1,143 @@
+{
+  "version": 1796442160224,
+  "generatedAt": "2026-12-05T03:42:40.224Z",
+  "preloadPackages": [
+    "texlive-basic.js"
+  ],
+  "catalogPackages": [
+    "texlive-extra.js",
+    "texlive-recommended.js"
+  ],
+  "dataPackages": [
+    "texlive-basic.js"
+  ],
+  "chunks": {
+    "texlive-basic.data": [
+      "texlive-basic.data.part000",
+      "texlive-basic.data.part001"
+    ],
+    "texlive-extra.data": [
+      "texlive-extra.data.part000",
+      "texlive-extra.data.part001",
+      "texlive-extra.data.part002",
+      "texlive-extra.data.part003",
+      "texlive-extra.data.part004",
+      "texlive-extra.data.part005",
+      "texlive-extra.data.part006",
+      "texlive-extra.data.part007"
+    ],
+    "texlive-recommended.data": [
+      "texlive-recommended.data.part000",
+      "texlive-recommended.data.part001",
+      "texlive-recommended.data.part002",
+      "texlive-recommended.data.part003",
+      "texlive-recommended.data.part004"
+    ]
+  },
+  "files": [
+    {
+      "name": "biber.data",
+      "size": 21079910
+    },
+    {
+      "name": "biber.js",
+      "size": 1069103
+    },
+    {
+      "name": "biber.wasm",
+      "size": 9644474
+    },
+    {
+      "name": "busytex.js",
+      "size": 271047
+    },
+    {
+      "name": "busytex.wasm",
+      "size": 32507525
+    },
+    {
+      "name": "busytex_biber.js",
+      "size": 3688
+    },
+    {
+      "name": "busytex_pipeline.js",
+      "size": 37112
+    },
+    {
+      "name": "busytex_worker.js",
+      "size": 3123
+    },
+    {
+      "name": "texlive-basic.data",
+      "size": 92785062
+    },
+    {
+      "name": "texlive-basic.js",
+      "size": 2091651
+    },
+    {
+      "name": "texlive-basic.js.providespackage.txt",
+      "size": 17646
+    },
+    {
+      "name": "texlive-basic.profile",
+      "size": 553
+    },
+    {
+      "name": "texlive-basic.txt",
+      "size": 545452
+    },
+    {
+      "name": "texlive-extra.data",
+      "size": 341568560
+    },
+    {
+      "name": "texlive-extra.js",
+      "size": 7345232
+    },
+    {
+      "name": "texlive-extra.js.providespackage.txt",
+      "size": 153961
+    },
+    {
+      "name": "texlive-extra.profile",
+      "size": 639
+    },
+    {
+      "name": "texlive-extra.txt",
+      "size": 1864342
+    },
+    {
+      "name": "texlive-recommended.data",
+      "size": 201197697
+    },
+    {
+      "name": "texlive-recommended.js",
+      "size": 3929114
+    },
+    {
+      "name": "texlive-recommended.js.providespackage.txt",
+      "size": 27453
+    },
+    {
+      "name": "texlive-recommended.profile",
+      "size": 638
+    },
+    {
+      "name": "texlive-recommended.txt",
+      "size": 1081332
+    },
+    {
+      "name": "texmf.cnf",
+      "size": 43630
+    },
+    {
+      "name": "texmfrepo.txt",
+      "size": 962812
+    },
+    {
+      "name": "versions.txt",
+      "size": 438
+    }
+  ]
+}
